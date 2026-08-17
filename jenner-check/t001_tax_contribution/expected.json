@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T13:20:00Z",
+  "_captured_run_id": "r_14d7c37b08c348d48a0061c550ed8320",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote p.tax_2015 (8 rows, 2 columns).",
+    "NOTE: Wrote p.usa_population (8 rows, 2 columns).",
+    "NOTE: Table p.contribution created.",
+    "NOTE: 1 row(s) inserted into max_population.",
+    "NOTE: 1 row(s) inserted into p.p_max."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

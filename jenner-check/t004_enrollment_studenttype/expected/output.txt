@@ -1,0 +1,20 @@
+                                       Enrollment dataset with numeric variables
+
+                                       Enrollment dataset with numeric variables
+
+                                       Enrollment dataset with numeric variables
+
+                                       Enrollment dataset with numeric variables
+
+                                       Enrollment dataset with numeric variables
+
+
+  Obs                    enrolment  ug_enrollment2016  ug_enrollment2017  UGEnrollment_change
+-----  ---------------------------  -----------------  -----------------  -------------------
+    1  Continuing:                                  2                  1                -0.01
+    2  First_Time_Graduate:                         2                  3                 0.01
+    3  Re_Admitted:                                 1                  1                    0
+    4  Returningfromleave:                          1                  1                    0
+    5  Special_non_degree_seeking:                  .                  .                    .
+    6  Transfer:                                    1                  2                 0.01
+

@@ -1,0 +1,14 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library P assigned path=/tmp/work/r_0f9a6f3775ee4da894b38e4a3547c1bb/work/2a77cf76-b575-431a-9da0-18fae7dbca48.
+NOTE: DATA p.percentage_taxheads
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote p.percentage_taxheads (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

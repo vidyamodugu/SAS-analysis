@@ -1,0 +1,26 @@
+{
+  "_captured_at": "2026-08-17T13:45:00Z",
+  "_captured_run_id": "r_a506f43dbd7f42adaf34d7c058a50ef7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote sasuser.univ2016 (8 rows, 6 columns).",
+    "NOTE: Wrote sasuser.univ2017 (8 rows, 6 columns).",
+    "NOTE: Table SASUSER.UGEnrollmenttype2016 created.",
+    "NOTE: Table SASUSER.UGEnrollmenttype2017 created.",
+    "NOTE: Table sasuser.Percentage_Change_of_enrollment created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "Continuing:",
+    "First_Time_Graduate:",
+    "Transfer:"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

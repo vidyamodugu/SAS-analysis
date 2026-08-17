@@ -1,0 +1,37 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library SASUSER assigned path=/tmp/work/r_646968b142cc4c949f021c14103e6dad/work/73ba43ce-1b01-42da-bda4-1436a05c1945.
+NOTE: DATA sasuser.univ2016
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote sasuser.univ2016 (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table sasuser.Enrolled_UG2016 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table sasuser.region_UG2016 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table sasuser.instate_outstate created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table sasuser.dummy_UG2016 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table SASUSER.UG_region_2016 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=sasuser.dummy_UG2016
+
+NOTE: PROC PRINT completed: 8 observations printed, 10 variables
+NOTE: PROC PRINT data=SASUSER.UG_region_2016
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables

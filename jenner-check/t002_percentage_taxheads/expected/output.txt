@@ -1,0 +1,6 @@
+Area_name  Income_percentage
+---------  -----------------
+Tarrant                 61.7
+Travis                  65.9
+Collin                    69
+Harris                  72.4

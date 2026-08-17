@@ -1,0 +1,20 @@
+
+  Obs  area_name   contribution
+-----  ---------  -------------
+    1  El_Paso     4.9427813052
+    2  Denton      5.7611225809
+    3  Collin      6.6776648097
+    4  Tarrant     8.3907258802
+    5  Bexar       9.5145812321
+    6  Travis     10.7693711882
+    7  Dallas     15.5266618043
+    8  Harris     20.2293963353
+
+  Obs  AREA_NAME         MAXPOPULATION
+-----  ---------  --------------------
+    1  Harris                  4538000
+
+  Obs  AREA_NAME  YEAR          PROPERTY_MAX
+-----  ---------  ----  --------------------
+    1  Harris     2015                  43.6
+
