@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_tax_contribution",
+  "source_file": "Tax_contribution.sas",
+  "source_blob_sha": "511b881b1d5404db369c48c0fbbef42bb5a58331",
+  "source_commit": "9ec6bffafb4841170f79ce2974f446853fa3eab7",
+  "notes": "Computes each area's share of total taxes and finds the max-population / max-property-percentage area via PROC SQL HAVING. Original reads p.tax_2015 / p.usa_population / p.percentage from the author's local session; this bundle substitutes small mock DATALINES tables with the same column shapes so the three PROC SQL steps run unmodified."
+}

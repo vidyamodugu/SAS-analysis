@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_percentage_taxheads",
+  "source_file": "full_code_final.sas",
+  "source_blob_sha": "6ec4466777e53a69cf6d918b186aa99fe6c49423",
+  "source_commit": "9ec6bffafb4841170f79ce2974f446853fa3eab7",
+  "notes": "Filters/sorts area-level income-percentage figures (Income_percentage>60, ordered ascending). Original reads p.percentage_taxheads from the author's local session; this bundle substitutes a small mock DATALINES table with the same columns so the select/where/order-by runs unmodified."
+}

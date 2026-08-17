@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_enrollment_studenttype",
+  "source_file": "Enrollment by student type.sas",
+  "source_blob_sha": "b8eef5afca7eb76a9e336cf84a46338b9a4b3fca",
+  "source_commit": "9ec6bffafb4841170f79ce2974f446853fa3eab7",
+  "notes": "Breaks enrolled undergraduates down by STUDENT_TYPE_DESC (New First Time, Continuing, Special non-degree, Re-Admitted, Transfer, Returning from leave) via a six-way UNION query, then computes the 2016->2017 percentage change. Original reads sasuser.univ2016/univ2017 from an Excel census import via a libname pointed at the author's SAS Studio folder; this bundle substitutes a small mock roster with the same columns so the student-type breakdown and change calculation run unmodified. Trimmed to the UG-enrollment-count portion of the original (which repeats the same pattern for credit hours, FTE, and graduate level)."
+}

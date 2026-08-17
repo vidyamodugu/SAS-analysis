@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_enrollment_residency",
+  "source_file": "Enrollment by Residency .sas",
+  "source_blob_sha": "4586a5bde07e20c5169c3bc72eeb1b258ac64153",
+  "source_commit": "9ec6bffafb4841170f79ce2974f446853fa3eab7",
+  "notes": "Derives a state code from ADMIT_RESIDENCE with a length/substr rule, classifies in-state (TX) vs. out-state via CASE WHEN, then sums enrolled undergraduates by region with a UNION query. Original reads sasuser.univ2016/univ2017 from an Excel census import (Fall_census_2017.XLS.xlsx) via a libname pointed at the author's SAS Studio folder; this bundle substitutes a small mock roster with the same columns (ENROLLED_IND, REGISTERED_IND, ADMIT_RESIDENCE, LEVEL, TOT_REG_HOURS, FTE) so the state-parsing and region-aggregation logic runs unmodified. Trimmed to the 2016 UG-region portion of the original (which repeats the same pattern for 2017, graduate level, credit hours, and FTE)."
+}

@@ -1,0 +1,30 @@
+                                       Enrollment dataset with numeric variables
+
+                                       Enrollment dataset with numeric variables
+
+                                       Enrollment dataset with numeric variables
+
+                                       Enrollment dataset with numeric variables
+
+                                       Enrollment dataset with numeric variables
+
+
+  Obs  enrolled_ind  registered_ind  admit_residence  level  tot_reg_hours  fte  enrolled  state         instate_outstate  dummy_region
+-----  ------------  --------------  ---------------  -----  -------------  ---  --------  -----  -----------------------  ------------
+    1  Y             Y               TX001            UG                15    1         1  TX     in state                            1
+    2  Y             Y               TX002            UG                12    1         1  TX     in state                            1
+    3  Y             Y               CA003            UG                14    1         1  CA     out state/international             0
+    4  Y             Y               TX004            UG                 9    0         1  TX     in state                            1
+    5  N             Y               TX005            UG                 0    0         0  TX     in state                            1
+    6  Y             Y               OK006            UG                13    1         1  OK     out state/international             0
+    7  Y             Y               TX007            GR                 9    1         1  TX     in state                            1
+    8  Y             Y               NY008            GR                 6    0         1  NY     out state/international             0
+
+                                       Enrollment dataset with numeric variables
+
+
+  Obs      region  UG_region2016
+-----  ----------  -------------
+    1  in state:               3
+    2  out-state:              2
+

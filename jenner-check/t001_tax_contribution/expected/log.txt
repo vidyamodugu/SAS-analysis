@@ -1,0 +1,58 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library P assigned path=/tmp/work/r_14d7c37b08c348d48a0061c550ed8320/work/2f33ee86-5ba4-48a8-aad3-f605bb043fdb.
+NOTE: DATA p.tax_2015
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote p.tax_2015 (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA p.usa_population
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote p.usa_population (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA p.percentage
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote p.percentage (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table p.contribution created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table max_population created with 2 columns.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 1 row(s) inserted into max_population.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table p.p_max created with 3 columns.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 1 row(s) inserted into p.p_max.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=p.contribution
+
+NOTE: PROC PRINT completed: 8 observations printed, 2 variables
+NOTE: PROC PRINT data=max_population
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: PROC PRINT data=p.p_max
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables

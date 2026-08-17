@@ -1,0 +1,26 @@
+{
+  "_captured_at": "2026-08-17T13:35:00Z",
+  "_captured_run_id": "r_646968b142cc4c949f021c14103e6dad",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote sasuser.univ2016 (8 rows, 6 columns).",
+    "NOTE: Table sasuser.Enrolled_UG2016 created.",
+    "NOTE: Table sasuser.region_UG2016 created.",
+    "NOTE: Table sasuser.instate_outstate created.",
+    "NOTE: Table sasuser.dummy_UG2016 created.",
+    "NOTE: Table SASUSER.UG_region_2016 created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "in state",
+    "out state/international"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
